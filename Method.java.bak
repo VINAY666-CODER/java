@@ -1,0 +1,18 @@
+class  Method
+{
+        bark();
+   public static void greet(){
+	   System.out.println("greeeting");
+
+   }
+	public static void main(String[] args) 
+	{
+		System.out.println("Hello World!");
+               greet();
+	}
+     public static void bark(){
+		System.out.println("dog is barking ");
+       
+     } 
+}
+ 
